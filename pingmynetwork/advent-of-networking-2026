@@ -1,0 +1,20 @@
+Day 1: The Queue at the Reception
+Answer1: no internet
+Answer2: media disconnected
+Answer3: fa0/2
+Answer4: notconnect
+Answer5: 102
+Flag: PMN{THE_QUEUE_IS_MOVING}
+
+Day 2: The New PC at the Entrance
+Answer1: ERR_NAME_NOT_RESOLVED
+Answer2: 169.254.51.85
+Answer3: DHCP
+Answer4: 10.0.10.12
+Answer5: 255.255.255.0
+Answer6: 10.0.10.1
+Answer7: staff
+Answer8: 10.0.30.10
+Answer9: 4
+Answer10: Priya Nair
+Flag: PMN{ALFRED_HAS_HIS_LIST}
