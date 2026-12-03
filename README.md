@@ -1,2 +1,2 @@
 # network
-Git repo to store network courses and labs
+Git repo to store CCNA/CCNP courses and labs
