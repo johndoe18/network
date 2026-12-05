@@ -18,3 +18,28 @@ Answer8: 10.0.30.10
 Answer9: 4
 Answer10: Priya Nair
 Flag: PMN{ALFRED_HAS_HIS_LIST}
+
+Day3: The Empty Screen in the Kitchen
+Answer1: 4
+Answer2: 10.0.10.22
+Answer3: 4
+Answer4: 2
+Answer5: 10.0.10.22
+Answer6: Lobby-TV
+Flag: PMN{ONE_ADDRESS_ONE_DEVICE}
+
+Day4: 
+Answer1: Destination host unreachable
+Answer2: 4
+Answer3: 10.0.10.254
+Answer4: 10.0.10.1
+Flag: PMN{THE_WAY_OUT}
+
+Day5:
+Answer1: ERR_NAME_NOT_RESOLVED
+Answer2: 169.254.80.106
+Answer3: 8
+Answer4: 8
+Answer5: 10.0.20.108
+Answer6: Suite-301
+Flag: PMN{ROOM_FOR_EVERYONE}
