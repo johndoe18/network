@@ -28,14 +28,14 @@ Answer5: 10.0.10.22
 Answer6: Lobby-TV
 Flag: PMN{ONE_ADDRESS_ONE_DEVICE}
 
-Day4: 
+Day4: The Bar Without Orders
 Answer1: Destination host unreachable
 Answer2: 4
 Answer3: 10.0.10.254
 Answer4: 10.0.10.1
 Flag: PMN{THE_WAY_OUT}
 
-Day5:
+Day5: The Rooms Without Internet
 Answer1: ERR_NAME_NOT_RESOLVED
 Answer2: 169.254.80.106
 Answer3: 8
