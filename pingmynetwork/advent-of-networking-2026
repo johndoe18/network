@@ -43,3 +43,13 @@ Answer4: 8
 Answer5: 10.0.20.108
 Answer6: Suite-301
 Flag: PMN{ROOM_FOR_EVERYONE}
+
+Day6: The Cleaning List Is Wrong
+Answer1: 13
+Answer2: Daisy Bel
+Answer3: SRV-NET
+Answer4: 10.0.20.50
+Answer5: 10.0.30.20
+Answer6: Daisy Bell
+Answer7: 10.0.30.20 
+Flag: PMN{NO_ROOM_THIRTEEN}
