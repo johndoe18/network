@@ -53,3 +53,18 @@ Answer5: 10.0.30.20
 Answer6: Daisy Bell
 Answer7: 10.0.30.20 
 Flag: PMN{NO_ROOM_THIRTEEN}
+
+Day7: A New Switch in the Ballroom
+Answer1: Switch>
+Answer2: Switch#
+Answer3: Ballroom
+Answer4: SW-BALLROOM(config)#
+Answer5: Switch>
+Answer6: Ballroom
+Answer7: yes
+Answer8: SW-BALLROOM#
+Answer9: Switch
+Answer10: Switch
+Answer11: [OK]
+Answer12: SW-BALLROOM
+Flag: PMN{SAVED_TO_STARTUP_CONFIG}
