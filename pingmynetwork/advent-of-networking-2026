@@ -68,3 +68,15 @@ Answer10: Switch
 Answer11: [OK]
 Answer12: SW-BALLROOM
 Flag: PMN{SAVED_TO_STARTUP_CONFIG}
+
+Day8: The Wrong Video on the Lobby TV
+Answer1: ERR_NAME_NOT_RESOLVED
+Answer2: 10.0.10.13
+Answer3: 0
+Answer4: Hot chocolate
+Answer5: Fa0/3
+Answer6: STAFF
+Answer7: GUESTS
+Answer8: 4
+Flag: PMN{ONE_SWITCH_MANY_VLANS}
+
