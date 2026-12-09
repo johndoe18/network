@@ -80,3 +80,17 @@ Answer7: GUESTS
 Answer8: 4
 Flag: PMN{ONE_SWITCH_MANY_VLANS}
 
+Day9: The Gift Under the Tree
+Answer1: 5
+Answer2: SW-CORE
+Answer3: fa0/8
+Answer4: 44-82-71-55-10-72
+Answer5: 4
+Answer6: Gi0/1
+Answer7: Fa0/2
+Answer8: 2627.9539.8721
+Answer9: Fa0/1
+Answer10: Fa0/3
+Answer11: disabled
+Answer12: no
+Flag: PMN{EVERY_DEVICE_HAS_A_MAC}
