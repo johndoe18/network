@@ -1,4 +1,4 @@
-Day 1: The Queue at the Reception
+Day1: The Queue at the Reception
 Answer1: no internet
 Answer2: media disconnected
 Answer3: fa0/2
@@ -6,7 +6,7 @@ Answer4: notconnect
 Answer5: 102
 Flag: PMN{THE_QUEUE_IS_MOVING}
 
-Day 2: The New PC at the Entrance
+Day2: The New PC at the Entrance
 Answer1: ERR_NAME_NOT_RESOLVED
 Answer2: 169.254.51.85
 Answer3: DHCP
@@ -94,3 +94,199 @@ Answer10: Fa0/3
 Answer11: disabled
 Answer12: no
 Flag: PMN{EVERY_DEVICE_HAS_A_MAC}
+
+Day10: The Second Floor Without Internet
+Answer1: 169.254.107.26
+Answer2: DHCP
+Answer3: 10.0.20.1
+Answer4: Fa0/5
+Answer5: 10,30,99
+Answer6: 20
+Answer7: 10,20,30,99
+Answer8: 10.0.20.1
+Flag: PMN{VLAN_20_TAKES_THE_TRUNK}
+
+Day11: The Christmas Menu 
+Answer1: To be announced
+Answer2: /root
+Answer3: notes.txt
+Answer4: /var/www/html
+Answer5: 7
+Answer6: Fish and chips
+Answer7: /home/chef
+Answer8: 2
+Answer9: Daisy
+Answer10: /srv/coldroom
+Answer11: Roast turkey with chestnuts
+Answer12: Roast turkey with chestnuts
+Answer13: Fish pie
+Flag: PMN{EVERY_PAGE_IS_A_FILE}
+
+Day12:
+Answer1:
+Answer2:
+Answer3:
+Answer4:
+Answer5:
+Answer6:
+Answer7:
+Answer8:
+Answer9:
+Answer10:
+Flag:
+
+Day13:
+Answer1:
+Answer2:
+Answer3:
+Answer4:
+Answer5:
+Answer6:
+Answer7:
+Answer8:
+Answer9:
+Answer10:
+Flag:
+
+Day14:
+Answer1:
+Answer2:
+Answer3:
+Answer4:
+Answer5:
+Answer6:
+Answer7:
+Answer8:
+Answer9:
+Answer10:
+Flag:
+
+Day15:
+Answer1:
+Answer2:
+Answer3:
+Answer4:
+Answer5:
+Answer6:
+Answer7:
+Answer8:
+Answer9:
+Answer10:
+Flag:
+
+Day16:
+Answer1:
+Answer2:
+Answer3:
+Answer4:
+Answer5:
+Answer6:
+Answer7:
+Answer8:
+Answer9:
+Answer10:
+Flag:
+
+Day17:
+Answer1:
+Answer2:
+Answer3:
+Answer4:
+Answer5:
+Answer6:
+Answer7:
+Answer8:
+Answer9:
+Answer10:
+Flag:
+
+Day18:
+Answer1:
+Answer2:
+Answer3:
+Answer4:
+Answer5:
+Answer6:
+Answer7:
+Answer8:
+Answer9:
+Answer10:
+Flag:
+
+Day19:
+Answer1:
+Answer2:
+Answer3:
+Answer4:
+Answer5:
+Answer6:
+Answer7:
+Answer8:
+Answer9:
+Answer10:
+Flag:
+
+Day20:
+Answer1:
+Answer2:
+Answer3:
+Answer4:
+Answer5:
+Answer6:
+Answer7:
+Answer8:
+Answer9:
+Answer10:
+Flag:
+
+Day21:
+Answer1:
+Answer2:
+Answer3:
+Answer4:
+Answer5:
+Answer6:
+Answer7:
+Answer8:
+Answer9:
+Answer10:
+Flag:
+
+Day22:
+Answer1:
+Answer2:
+Answer3:
+Answer4:
+Answer5:
+Answer6:
+Answer7:
+Answer8:
+Answer9:
+Answer10:
+Flag:
+
+Day23:
+Answer1:
+Answer2:
+Answer3:
+Answer4:
+Answer5:
+Answer6:
+Answer7:
+Answer8:
+Answer9:
+Answer10:
+Flag:
+
+Day24:
+Answer1:
+Answer2:
+Answer3:
+Answer4:
+Answer5:
+Answer6:
+Answer7:
+Answer8:
+Answer9:
+Answer10:
+Flag:
