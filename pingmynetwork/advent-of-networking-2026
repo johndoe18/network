@@ -122,31 +122,40 @@ Answer12: Roast turkey with chestnuts
 Answer13: Fish pie
 Flag: PMN{EVERY_PAGE_IS_A_FILE}
 
-Day12:
-Answer1:
-Answer2:
-Answer3:
-Answer4:
-Answer5:
-Answer6:
-Answer7:
-Answer8:
-Answer9:
-Answer10:
-Flag:
+Day12: The Broken Cable On The First Floor
+Answer1: 169.254.48.228
+Answer2: 255.255.0.0
+Answer3: 255.255.0.0
+Answer4: SW-FLOOR1
+Answer5: 10.0.20.1
+Answer6: 1
+Answer7: notconnect
+Answer8: 20
+Answer9: 10.0.20.1
+Answer10: 10.0.20.1
+Answer11: 10.0.20.1
+Answer12: 3
+Answer13: 2
+Answer14: ERR_NAME_NOT_RESOLVED
+Answer15: 10
+Answer16: trunking
+Flag: PMN{THE_OLD_CABLE_IS_A_TRUNK}
 
-Day13:
-Answer1:
-Answer2:
-Answer3:
-Answer4:
-Answer5:
-Answer6:
-Answer7:
-Answer8:
-Answer9:
-Answer10:
-Flag:
+Day13: The Slow Bar at Six
+Answer1: 10.0.30.20
+Answer2: 298
+Answer3: 10.0.10.30
+Answer4: 150
+Answer5: 18:00
+Answer6: /show.txt
+Answer7: /tabs.html
+Answer8: 10.0.10.30
+Answer9: 0.2
+Answer10: sleep
+Answer11: 60
+Answer12: 300
+Answer13: 24
+Flag: PMN{EVERY_MESSAGE_HAS_A_SENDER}
 
 Day14:
 Answer1:
