@@ -156,6 +156,14 @@ Answer11: 60
 Answer12: 300
 Answer13: 24
 Flag: PMN{EVERY_MESSAGE_HAS_A_SENDER}
+Answer14: 10.0.10.21
+Answer15: 46
+Answer16: 10.0.30.20
+
+Day13 Side Quest
+Use 'ps aux' command to find the bash script location
+Flag1: PMN{A_SERVER_DOES_NOT_CALL_FIRST}
+Flag2: PMN{NOTHING_LEAVES_THE_HOTEL}
 
 Day14:
 Answer1:
