@@ -165,18 +165,19 @@ Use 'ps aux' command to find the bash script location
 Flag1: PMN{A_SERVER_DOES_NOT_CALL_FIRST}
 Flag2: PMN{NOTHING_LEAVES_THE_HOTEL}
 
-Day14:
-Answer1:
-Answer2:
-Answer3:
-Answer4:
-Answer5:
-Answer6:
-Answer7:
-Answer8:
-Answer9:
-Answer10:
-Flag:
+Day14: The Wrong Addresses in the Rooms
+Answer1: ERR_NAME_NOT_RESOLVED
+Answer2: 192.168.1.2
+Answer3: 192.168.1.1
+Answer4: 10.0.30.10
+Answer5: 3
+Answer6: 2c-3a-e8-1f-04-b7
+Answer7: Fa0/23
+Answer8: 1
+Answer9: DHCP server
+Answer10: 10.0.30.10
+Answer11: 10.0.20.1
+Flag: PMN{WHO_GAVE_ME_THIS_ADDRESS}
 
 Day15:
 Answer1:
