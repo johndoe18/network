@@ -179,31 +179,22 @@ Answer10: 10.0.30.10
 Answer11: 10.0.20.1
 Flag: PMN{WHO_GAVE_ME_THIS_ADDRESS}
 
-Day15:
-Answer1:
-Answer2:
-Answer3:
-Answer4:
-Answer5:
-Answer6:
-Answer7:
-Answer8:
-Answer9:
-Answer10:
-Flag:
+Day15: Someone Renamed a Switch
+Answer1: SANTA-WAS-HERE
+Answer2: santa 
+Answer3: password
+Answer4: secret
+Answer5: 1
+Answer6: 3
+Flag: PMN{READ_THE_RUNNING_CONFIG}
 
-Day16:
-Answer1:
-Answer2:
-Answer3:
-Answer4:
-Answer5:
-Answer6:
-Answer7:
-Answer8:
-Answer9:
-Answer10:
-Flag:
+Day16: The Empty Backups Folder
+Answer1: No such file or directory
+Answer2: SW-LOBBY-confg 
+Answer3: Fa0/2
+Answer4: ERR_ADDRESS_UNREACHABLE
+Answer5: 10
+Flag: PMN{ALWAYS_KEEP_A_BACKUP}
 
 Day17:
 Answer1:
