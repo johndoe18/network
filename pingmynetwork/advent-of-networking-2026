@@ -196,31 +196,27 @@ Answer4: ERR_ADDRESS_UNREACHABLE
 Answer5: 10
 Flag: PMN{ALWAYS_KEEP_A_BACKUP}
 
-Day17:
-Answer1:
-Answer2:
-Answer3:
-Answer4:
-Answer5:
-Answer6:
-Answer7:
-Answer8:
-Answer9:
-Answer10:
-Flag:
+Day17: The Free Upgrade
+Answer1: Presidential Suite
+Answer2: 2:14 AM
+Answer3: 10.0.20.1
+Answer4: GigabitEthernet0/1.20
+Answer5: 10.0.20.1
+Answer6: ERR_NAME_NOT_RESOLVED
+Flag: PMN{ONE_RULE_DENIES_THE_REST_PASSES}
 
-Day18:
-Answer1:
-Answer2:
-Answer3:
-Answer4:
-Answer5:
-Answer6:
-Answer7:
-Answer8:
-Answer9:
-Answer10:
-Flag:
+Day18: The Full Hotel
+Answer1: 2
+Answer2: ERR_CONNECTION_TIMED_OUT
+Answer3: 10.0.20.1
+Answer4: 4
+Answer5: 0
+Answer6: 2
+Answer7: 2
+Answer8: GUESTS
+Answer9: overload
+Answer10: 203.0.113.3
+Flag: PMN{ONE_ADDRESS_FOR_EVERY_GUEST}
 
 Day19:
 Answer1:
