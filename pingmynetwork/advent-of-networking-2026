@@ -218,18 +218,21 @@ Answer9: overload
 Answer10: 203.0.113.3
 Flag: PMN{ONE_ADDRESS_FOR_EVERY_GUEST}
 
-Day19:
-Answer1:
-Answer2:
-Answer3:
-Answer4:
-Answer5:
-Answer6:
-Answer7:
-Answer8:
-Answer9:
-Answer10:
-Flag:
+Day19: A Network for the Artists
+Answer1: 169.254.161.186
+Answer2: STAFF
+Answer3: Fa0/3
+Answer4: 10,20,30,99
+Answer5: 1
+Answer6: 10.0.40.1
+Answer7: 0
+Answer8: ARTISTS
+Answer9: 10,20,30,40,99
+Answer10: 2
+Answer11: 10.0.40.100
+Answer12: 4
+Answer13: R-INTERNET
+Flag: PMN{VLAN_40_END_TO_END}
 
 Day20:
 Answer1:
