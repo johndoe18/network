@@ -234,6 +234,26 @@ Answer12: 4
 Answer13: R-INTERNET
 Flag: PMN{VLAN_40_END_TO_END}
 
+Da19: Side Quest
+R-HQ is advertising 172.16.10.0/24 in area 0.
+R-LODGE is advertising 172.16.10.0/24 in area 50.
+Traffic from Office PC is routed to R-LODGE by R-STNIC (Office PC's gateway).
+Traceroute from Office PC shows R-LODGE as last functional hop to reach 172.16.10.0/24.
+As 172.16.10.0/24 is located behind R-HQ, we must remove the "network 172.16.10.0 0.0.0.255 area 50" line from OSPF configuration on R-LODGE.
+conf t
+router ospf 1
+no network 172.16.10.0 0.0.0.255 area 50
+end
+Then, we must update the OSPF configuration on R-HQ to advertise 172.16.10.0/24 in area 50.
+conf t
+router ospf 1
+no network 172.16.10.0 0.0.0.255 area 0
+network 172.16.10.0 0.0.0.255 area 50
+end
+Verify network topology and advertised routes on the routers with "show ip route ospf" command.
+Ping from Office PC 172.16.50.10 (behind R-LODGE) to 172.16.10.20 (behind R-HQ) now works fine.
+Flag: PMN{NOTHING_LASTS_LIKE_A_TEST}
+
 Day20:
 Answer1:
 Answer2:
