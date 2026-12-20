@@ -254,18 +254,29 @@ Verify network topology and advertised routes on the routers with "show ip route
 Ping from Office PC 172.16.50.10 (behind R-LODGE) to 172.16.10.20 (behind R-HQ) now works fine.
 Flag: PMN{NOTHING_LASTS_LIKE_A_TEST}
 
-Day20:
-Answer1:
-Answer2:
-Answer3:
-Answer4:
-Answer5:
-Answer6:
-Answer7:
-Answer8:
-Answer9:
-Answer10:
-Flag:
+Day20: The Missing Nutcracker
+Answer1: Fa0/1
+Answer2: 0
+Answer3: power-on
+Answer4: 7
+Answer5: 18
+Answer6: 292
+Answer7: SW-CORE
+Answer8: 02:07
+Answer9: 02:08
+Answer10: 02:31
+Answer11: 05:47
+Answer12: 0
+Answer13: 0
+Answer14: 05:58
+Answer15: 06:00
+Answer16: 13:26
+Answer17: *
+Answer18: synchronized
+Answer19: no
+Answer20: *
+Answer21: synchronized
+Flag: PMN{THE_SWITCH_KNOWS_THE_TIME}
 
 Day21:
 Answer1:
