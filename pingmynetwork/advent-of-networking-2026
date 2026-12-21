@@ -278,18 +278,26 @@ Answer20: *
 Answer21: synchronized
 Flag: PMN{THE_SWITCH_KNOWS_THE_TIME}
 
-Day21:
-Answer1:
-Answer2:
-Answer3:
-Answer4:
-Answer5:
-Answer6:
-Answer7:
-Answer8:
-Answer9:
-Answer10:
-Flag:
+Day21: The Christmas Market
+Answer1: 10.0.50.1
+Answer2: 10.0.50.1
+Answer3: 2
+Answer4: 0
+Answer5: S
+Answer6: 0
+Answer7: 203.0.113.1
+Answer8: 10.0.255.2
+Answer9: 10.0.255.1
+Answer10: 110
+Answer11: ERR_ADDRESS_UNREACHABLE
+Answer12: 10.0.50.1
+Answer13: 0.0.0.0/0
+Answer14: 10.0.255.1
+Answer15: 0
+Answer16: 3
+Answer17: 4
+Answer18: 203.0.113.2
+Flag: PMN{EVERY_ROUTER_NEEDS_THE_WAY_BACK}
 
 Day22:
 Answer1:
