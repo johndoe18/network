@@ -299,18 +299,22 @@ Answer17: 4
 Answer18: 203.0.113.2
 Flag: PMN{EVERY_ROUTER_NEEDS_THE_WAY_BACK}
 
-Day22:
-Answer1:
-Answer2:
-Answer3:
-Answer4:
-Answer5:
-Answer6:
-Answer7:
-Answer8:
-Answer9:
-Answer10:
-Flag:
+Day22: Three More Rooms for the Artists
+Answer1: 10.0.20.1
+Answer2: Fa0/3
+Answer3: 20
+Answer4: Fa0/4
+Answer5: 10,20,30,99
+Answer6: 10,20,30,40,99
+Answer7: 10.0.99.21
+Answer8: FastEthernet0/3
+Answer9: 40
+Answer10: 10.0.40.1
+Answer11: 10.0.99.23
+Answer12: Fa0/3
+Answer13: Fa0/7
+Answer14: 3
+Flag: PMN{ONE_SCRIPT_THREE_SWITCHES}
 
 Day23:
 Answer1:
