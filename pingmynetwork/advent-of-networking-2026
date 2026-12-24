@@ -336,15 +336,23 @@ Answer16: SW-CORE
 Answer17: SW-FLOOR1-confg
 Flag: PMN{A_NEW_SWITCH_KNOWS_NOTHING}
 
-Day24:
-Answer1:
-Answer2:
-Answer3:
-Answer4:
-Answer5:
-Answer6:
-Answer7:
-Answer8:
-Answer9:
-Answer10:
-Flag:
+Day24: Christmas Eve
+Answer1: ERR_NAME_NOT_RESOLVED
+Answer2: Destination host unreachable
+Answer3: HO-HO-HO
+Answer4: GUESTS
+Answer5: SW-LOBBY
+Answer6: 10
+Answer7: STAFF
+Answer8: Arrivals
+Answer9: 03:02
+Answer10: 10.0.20.50
+Answer11: a4c3.f024.1224  
+Answer12: Fa0/5
+Answer13: Room-102-desk
+Answer14: Mr. Watanabe
+Answer15: disabled
+Answer16: Sam
+Answer17: JingleBells
+Answer18: no
+Flag: PMN{MERRY_CHRISTMAS_ST_NIC}
