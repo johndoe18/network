@@ -316,18 +316,25 @@ Answer13: Fa0/7
 Answer14: 3
 Flag: PMN{ONE_SCRIPT_THREE_SWITCHES}
 
-Day23:
-Answer1:
-Answer2:
-Answer3:
-Answer4:
-Answer5:
-Answer6:
-Answer7:
-Answer8:
-Answer9:
-Answer10:
-Flag:
+Day23: The Power Cut
+Answer1: 169.254.48.228
+Answer2: 0
+Answer3: 1
+Answer4: SW-FLOOR1
+Answer5: MGMT
+Answer6: 0
+Answer7: on
+Answer8: 10.0.20.1
+Answer9: ERR_NAME_NOT_RESOLVED
+Answer10: 10.0.10.1
+Answer11: 206
+Answer12: 10.0.20.1
+Answer13: 10.0.40.1
+Answer14: 0
+Answer15: 100
+Answer16: SW-CORE
+Answer17: SW-FLOOR1-confg
+Flag: PMN{A_NEW_SWITCH_KNOWS_NOTHING}
 
 Day24:
 Answer1:
